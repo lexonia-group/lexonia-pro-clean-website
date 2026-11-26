@@ -27,6 +27,19 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-11-26 (weekly run)
+
+- Heartbeat: run 2026-11-26 06:22 CT, engine data 2026-11-23 (Monday run on the owner's computer).
+- Yardstick: 1-8 not in the top 10 wherever measured (town checks Oct 26 - Nov 23; 6-8 not in results, approx., web search). 9 multi-story building cleaning: 6 impressions, average position 33.2 (28 days; 22 impressions, position 27.3 over 3 months). 10 Lexonia Pro Clean: query "lexonia" position 3.5; Bing #1 for the name.
+- Site, last 28 days: 3 clicks, 118 impressions (was 139), average position 30.6 (was 24.4); 3 months: 6 clicks, 171 impressions. 15 pages indexed (was 14). Pages: home 74 impressions, position 8.9, 3 clicks; why-us 46, 6.8, 1 click; services 39, 6.7; office-cleaning 24, 7.8; retail-cleaning 14, 9.7. Query positions now recorded: janitorial service 1.0 (2 impressions), janitorial services near me 10.0 (2), average office cleaning cost 15.0 (1), how much does office cleaning cost 30.0 (3), how often should an office be cleaned 76.5 (16).
+- Google listing: 68 profile views (was 55), 1 interaction to date, 0 calls. Bing (public read): name search #1 home, #2 how-it-works, #9 the compare-proposals article, #10 office-cleaning.
+- Town checks Nov 23 (Burnsville, Eagan, Mendota Heights, Maple Grove 1 of 3): map pack 0 of 8, organic top 10 0 of 8, AI Overview shown on 8 and names us 0. 17 of 19 cities measured (Minneapolis and St. Paul next).
+- AI prompts naming us: 0 of 5 (Claude web search). Monthly buyer research Nov 23 (Apify; the same 5 prompts in Google AI Overview, ChatGPT, Perplexity, Gemini, Copilot): 1 mention, Perplexity on prompt A, taken from the Thumbtack Eden Prairie list; no assistant cited lexoniaproclean.com. Google, 57 local searches: AI Overview on 52, names us 0.
+- Leads (Nov 18 - Nov 26): website 0 (the form ran only for the Nov 20 repeat copies of an old request and the Nov 21 guard tests); Thumbtack 0; outreach replies 0.
+- Social: Thu Nov 19 article post and Tue Nov 24 customer job photo post (sink detail) published on Facebook and Google; the daily publisher ran every day Nov 19-25.
+- Decision: no page change this week. No yardstick search sits in positions 4-10 (Close); item 9 is Far and is already the Dec 17 article topic. "janitorial services near me" (position 10.0) has 2 impressions, too few to act on. The Nov 17 home page change has under a week of data in this read; judged again Dec 3. Office, retail and Services unlock Nov 30.
+- Changed: this week's article "Switching Cleaning Companies: How the Changeover Works" goes live. October entries moved to seo/LOG-2026-10.md.
+
 ## 2026-11-19 (weekly run; gate open from today)
 
 - Heartbeat: run 2026-11-19 06:22 CT, engine data 2026-11-16 (Monday run on the owner's computer).
@@ -72,26 +85,4 @@ E. Commercial cleaning company for a multi-story office building in Bloomington 
 - What it should move: yardstick 1, 4, 5 and 8 and prompt D. The ledger blocks the next change to these three pages until Nov 30.
 - Not a site effect: the owner is stopping Yelp ads (Nov 2), so the Yelp "sponsored" list mentions seen in the Edina and Bloomington town checks will drop out.
 
-## 2026-10-29 (weekly run; gate closed until Nov 19)
-
-- Heartbeat: run 2026-10-29 06:28 CT, engine data 2026-10-26 (baseline + update).
-- Yardstick: 1-3 Eden Prairie: not in organic top 20, not in map pack (town check Oct 26). 4 Minnetonka: not in top 20 (town check). 5 Edina: not in results (approx., web search; town check blocked). 6 commercial cleaning Minneapolis, 7 janitorial services Twin Cities, 8 retail store cleaning Minneapolis: not in results (approx.). 9 multi-story building cleaning: visible in Search Console, 16 impressions, 0 clicks (site average position 16.8). 10 Lexonia Pro Clean: not in Claude web search results (approx.); the site is in Google's index (14 pages).
-- AI prompts naming us: 0 of 5 (Claude web search); Google AI Overviews 0 of 10 town searches (Oct 26). Results come from franchise city pages (Anago, JAN-PRO, Coverall), BookCleanGo city pages, Thumbtack and press releases.
-- Findings: Google impressions started Oct 19 (53 in the first week); first Google review (5 stars) Oct 26; Bing has 0 pages indexed. Thumbtack (Eden Prairie) and Yelp (Hopkins office cleaning) list pages put Lexonia Pro Clean first.
-- Changed: this week's article "What Does Commercial Office Cleaning Include?" goes live; Yelp profile added to the footer icons and sameAs; ImageObject creator, creditText and copyrightNotice removed (Search Console image metadata notes; no license fields we cannot back). Fixed query set (13 queries) replaced by the frozen yardstick and AI prompts above.
-- No page text changes: the gate opens Nov 19 and the change ledger blocks engine changes before Nov 17.
-
-## 2026-10-20 (service pages + change ledger)
-
-- Diagnosis: not indexed yet; 0 Google reviews; no page whose title matched what buyers type ("office cleaning Eden Prairie"). Competitor audit (3 Google searches from Eden Prairie, 12 local sites): map top 3 won with 6-65 reviews; page-1 city results come from a title that matches the search; nobody shows prices; Thumbtack's "10 Best Commercial Cleaners in Eden Prairie" is the #1 web result and lists Lexonia Pro Clean first.
-- Hypotheses: (1) a page titled for the search, with the price in text, reaches page 1 for Eden Prairie searches within 4 weeks of indexing; (2) new pages plus indexing requests get the site indexed within 14 days; (3) listing posts plus first commercial reviews put the listing in the Eden Prairie map top 3 (judged 8 weeks after indexing); (4) prices in text and one fact set everywhere get AI answers to name us for office cleaning cost in Eden Prairie.
-- Changed: 4 service pages (office, retail and boutique, multi-story buildings, interior windows) as tabs inside Services; Services page title now names Eden Prairie and the Twin Cities; starting price in text in the FAQ and llms.txt; Hopkins and Chaska added to the cities (they are on the Google listing); "supplies and equipment included" corrected to "cleaning liquids and equipment" (consumables come from the client); change ledger with a 28-day rule; Search Console file guard; phone footer clear of the Music button.
-
-## 2026-10-18 (baseline)
-
-- Index: not found for its own name or domain (same as Oct 17). The site went live Oct 15; nothing below matters until search engines index it.
-- Queries 3-13: "-" everywhere. Who shows instead: Anago (one page per city and service term, e.g. Eden Prairie, Minneapolis janitorial), JAN-PRO Twin Cities (city articles: Bloomington office cleaning), SERVPRO, HomeAdvisor, press releases (Health Point).
-- Site wording gap: "Minneapolis" appeared 0 times; "janitorial" only in photo captions.
-- Changed in this deploy: home title and description lead with commercial cleaning and janitorial services; Minneapolis, St. Paul and the 14 named suburbs (the Google listing's service areas) on the home page, FAQ, footer, schema and llms.txt; hours 4 PM-3 AM in schema; IndexNow key file; blog with 4 guides; phone nav fits five tabs.
-- Correction, same day: the owner's plan is ONE article per week. Three guides were re-dated to the Thursdays their Facebook posts go out (Oct 29, Nov 5, Nov 12); "How Often Should a Small Office Be Cleaned?" stays live as this week's article.
-- Next: Google Search Console and Bing Webmaster Tools (owner enables), Bing Places and Yelp listings, Google listing link in sameAs once verified.
+Older weeks (October 2026): seo/LOG-2026-10.md
