@@ -27,6 +27,20 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-03 (weekly run + monthly report)
+
+- Heartbeat: run 2026-12-03 06:22 CT, engine data 2026-11-30 (Monday run on the owner's computer).
+- Yardstick: 1 office cleaning Eden Prairie: not in top 10 (town check Oct 26); Search Console "office cleaning services eden prairie" 1 impression, position 58.0. 2 commercial cleaning Eden Prairie: "commercial cleaning eden prairie" 1 impression, position 90.0. 3 janitorial services Eden Prairie: not in top 10 (Oct 26). 4 office cleaning Minnetonka: "office cleaning minnetonka" 1 impression, position 1.0 (first appearance). 5 office cleaning Edina: not in top 10 (Nov 2). 6 commercial cleaning Minneapolis: not in top 10 (town check Nov 30). 7 janitorial services Twin Cities, 8 retail store cleaning Minneapolis: not in results (approx., web search). 9 multi-story building cleaning: no impressions in the last 28 days (3 months: 22, position 27.3). 10 Lexonia Pro Clean: "lexonia" position 3.5; Bing #1 for the name.
+- Site, last 28 days: 1 click, 107 impressions (was 118), average position 33.4 (was 30.6); 3 months: 6 clicks, 197 impressions. 16 pages indexed (was 15). New Eden Prairie queries: "cleaning services eden prairie" 10 impressions, position 33.0; "cleaning service eden prairie" 5, 37.0.
+- Articles, last 28 days (impressions / average position / clicks): how often should a small office be cleaned 20 / 64.7 / 0; how is office cleaning priced 7 / 30.3 / 0; what does office cleaning include 4 / 48.2 / 0; blog index 3 / 5.7 / 0; after-hours (Nov 12), comparing proposals (Nov 19) and switching (Nov 26) not shown yet.
+- Google listing: 85 profile views (was 68), 1 interaction to date, 0 calls; search terms not shown (fewer than 50 searches). Bing name search: 5 of our pages in the top 10 (was 4).
+- Town checks: all 19 cities now measured at least once (Maple Grove, Minneapolis, St. Paul on Nov 30: map pack 0 of 8, organic top 10 0 of 8, AI Overview shown on 6, names us 0). Only Eden Prairie has shown us in the map pack (Oct 26).
+- AI prompts naming us: 0 of 5 (Claude web search). Sources unchanged: Anago, BookCleanGo, Executive Clean, JAN-PRO, Coverall, Stratus, EMD, Thumbtack and BBB lists; cocllc.netlify.app for prompts D and E.
+- Leads (Nov 25 - Dec 3): website 0 (the quote form had no runs); Thumbtack 10 house-cleaning requests (residential, not pursued) and Taylor S. asking about a Maple Grove house cleaning on Dec 10 (flagged to the owner Dec 2); outreach: holiday emails 161 sent Nov 30 - Dec 2, 0 interested replies, 1 "stop" (on the do-not-contact list), 3 bounces.
+- Social: Thu Nov 26 article post and Tue Dec 1 article recap published; the daily publisher ran every day Nov 25 - Dec 2. Facebook and Google post reach not read (owner's computer not linked this morning).
+- Decision: no page change this week. No yardstick search with more than 2 impressions sits in positions 4-10 (Close); "office cleaning minnetonka" (1.0) and "janitorial services near me" (10.0) have 1-2 impressions. Item 9 is the Dec 17 article. The Nov 17 home page change is judged after its 4 weeks (Dec 17 run): home page 68 impressions, position 14.2 (Nov 23: 74, 8.9).
+- Changed: this week's article "What Happens at a Free Cleaning Walkthrough" goes live.
+
 ## 2026-11-26 (weekly run)
 
 - Heartbeat: run 2026-11-26 06:22 CT, engine data 2026-11-23 (Monday run on the owner's computer).
@@ -58,31 +72,5 @@ E. Commercial cleaning company for a multi-story office building in Bloomington 
 - Why: owner Nov 3 2026, "no you don't build page per town ... you have to optimize SEO to address it". The office and retail pages already name Eden Prairie, Edina and Minnetonka (Nov 2); the home page now carries the town names with the head terms commercial cleaning and janitorial.
 - What it should move: yardstick 2 and 3 (commercial cleaning / janitorial services Eden Prairie), 5 (Edina) and prompt E (Bloomington). Judge from Nov 26 at the earliest; the home page is locked until Dec 15. Office, retail and Services stay locked until Nov 30.
 
-## 2026-11-12 (weekly run; gate closed until Nov 19)
-
-- Heartbeat: run 2026-11-12 06:40 CT, engine data 2026-11-02 (stale: the Mon Nov 9 run could not read Search Console, the listing, Bing or town checks because the owner's computer was not linked; doc "Engine data 2026-11-09" records "not measured").
-- Yardstick: not re-measured this week; last values stand as in the Nov 5 entry (1-8 not in top 20 / not in results; 9 multi-story building cleaning 22 impressions, 0 clicks; 10 Lexonia Pro Clean organic #1). No new town checks (11 of 19 cities measured so far).
-- AI prompts naming us: 0 of 5 (Claude web search). Answers draw on Anago and JAN-PRO city pages, BookCleanGo city pages, Executive Clean, Coverall, EMD Cleaning, Thumbtack and BBB lists. New this week: a small local competitor site (cocllc.netlify.app) shows up for prompts B, D and E with a pricing FAQ and a Bloomington office-cleaning page.
-- Leads (Nov 5 - Nov 12): website 0 (the quote-form scenario had no runs since Nov 4). Outreach replies not counted this week: the Gmail connector was signed in to a different Google account, so the business inbox could not be read.
-- Social: Tue Nov 10 customer job photo post (restroom vanity) published on Facebook and Google; daily publisher ran every day checked.
-- Changed: this week's article "How After-Hours Office Cleaning Works" goes live. No page text changes: the gate opens Nov 19; office, retail and Services are locked until Nov 30; the home page title names towns on Nov 17.
-
-## 2026-11-05 (weekly run + monthly report; gate closed until Nov 19)
-
-- Heartbeat: run 2026-11-05 06:30 CT, engine data 2026-11-02 (Monday doc) plus the Wed Nov 4 town checks.
-- Runs moved (owner, Nov 4): the separate scheduled tasks are switched off; this weekly run and a Monday run (billing check + town checks) now fire in the owner's Pro Clean chat and report there. Wednesday town checks dropped.
-- Yardstick: 1-3 Eden Prairie: not in top 20, not in map pack (town check Oct 26). 4 Minnetonka: not in top 20 (Oct 26). 5 Edina: not in top 10, not in map pack (Nov 2). 6 commercial cleaning Minneapolis, 7 janitorial services Twin Cities, 8 retail store cleaning Minneapolis: not in results (approx., web search). 9 multi-story building cleaning: 22 impressions, 0 clicks (Search Console, Oct 19-31). 10 Lexonia Pro Clean: organic #1 (Google, Nov 2).
-- Site, Oct 19-31: 5 clicks, 90 impressions, average position 22.7; 13 pages indexed. Google listing: 27 views, 1 website click. Bing: 0 impressions, 0 Copilot citations.
-- Towns measured since Oct 26 (11 of 19): Eden Prairie, Minnetonka, Chanhassen, Hopkins (office search only), Edina, Bloomington, Chaska, St. Louis Park, Richfield, Wayzata, Excelsior. Map pack 0, organic top 10 0, AI Overview names us 0. The Yelp list mentions seen on Nov 2 (Edina, Bloomington) came from the paid Yelp slot; that ad ended Nov 3.
-- AI prompts naming us: 0 of 5 (Claude web search). Answers draw on franchise city pages (Anago, JAN-PRO, BookCleanGo, Executive Clean, Coverall), Thumbtack and BBB lists.
-- Leads (Oct 29 - Nov 5): website 0 real (1 internal test); outreach 1 reply (Hoyt: no common areas at Cedar Plaza or Hampshire Technology Center, each tenant hires its own cleaner); Transwestern blocked our sending address (do not contact).
-- Changed: this week's article "How Is Office Cleaning Priced?" goes live. Since the last entry: every blog article ends with the 19 service towns (Nov 3, commit 571c5a0). No page text changes: the gate opens Nov 19; office, retail and Services are locked until Nov 30; the home page title names towns on Nov 17.
-
-## 2026-11-02 (owner change between weekly runs)
-
-- Changed (owner waived the 28-day wait in chat, ledger type "owner waiver"): office page title "Office Cleaning Eden Prairie, Edina & Minnetonka | From $155"; retail page title "Retail Store Cleaning Edina, Eden Prairie, Minnetonka | $155+"; both descriptions give $155 per visit for 1,000–2,000 sq ft, weekly, and name southwest-metro towns; Services shows the full price table by size of space as text (was an image); llms.txt carries the same table. Commit 9dc44f5; IndexNow pinged for the three pages.
-- Why: owner wants the pages to target all southwest-metro cities, not only Eden Prairie, and the starting price tied to a size of space.
-- What it should move: yardstick 1, 4, 5 and 8 and prompt D. The ledger blocks the next change to these three pages until Nov 30.
-- Not a site effect: the owner is stopping Yelp ads (Nov 2), so the Yelp "sponsored" list mentions seen in the Edina and Bloomington town checks will drop out.
-
+Older weeks (November 2 - 12, 2026): seo/LOG-2026-11.md
 Older weeks (October 2026): seo/LOG-2026-10.md
