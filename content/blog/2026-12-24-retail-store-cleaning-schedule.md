@@ -1,7 +1,7 @@
 ---
 title: Scheduling Store Cleaning Around Retail Hours
 slug: retail-store-cleaning-schedule
-date: 2026-12-10
+date: 2026-12-24
 description: How a small store or boutique fits recurring cleaning around opening hours: after-close visits, what gets cleaned, and how often.
 category: Retail and boutique
 photo: https://images.unsplash.com/photo-1776000680544-ebf0989a71df?w=1600&q=80&fm=jpg

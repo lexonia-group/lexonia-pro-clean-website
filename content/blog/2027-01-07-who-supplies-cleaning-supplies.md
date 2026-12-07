@@ -1,7 +1,7 @@
 ---
 title: Who Supplies Trash Bags, Soap and Paper Towels?
 slug: who-supplies-cleaning-supplies
-date: 2026-12-24
+date: 2027-01-07
 description: Who supplies the consumables in a recurring office cleaning contract, what the cleaning company brings, and how restocking works each visit.
 category: Cost and contracts
 photo: https://images.unsplash.com/photo-1737256358826-8cab0b5b5fc0?w=1600&q=80&fm=jpg
