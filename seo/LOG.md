@@ -27,6 +27,12 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-08 (owner change between weekly runs)
+
+- Changed (ledger type "owner request"): Why Us page - Mitch V.'s Google review of Dec 7 2026 added word for word as the first of 4 review cards (2 x 2 grid on wide screens, one column on phones). First name + last initial and "Office cleaning" only; no company or town. No title, description or price change.
+- Why: owner Dec 8 2026 ("Please, do!"). It is the first review on the site that anyone can check on the Google listing, and it describes a 1,400 sq ft office, inside the 1,000-2,000 sq ft band the site prices at $155-$163 per visit.
+- Home page: the same card goes on Tue Dec 15 2026, when its 28-day gate opens (last home change Nov 17).
+
 ## 2026-12-03 (weekly run + monthly report)
 
 - Heartbeat: run 2026-12-03 06:22 CT, engine data 2026-11-30 (Monday run on the owner's computer).

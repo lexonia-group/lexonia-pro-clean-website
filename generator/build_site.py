@@ -22,7 +22,7 @@ _sh.copytree(os.path.join(here, 'assets_src'), out, dirs_exist_ok=True)   # phot
 
 import json as _json
 SITE = 'https://lexoniaproclean.com/'
-BUILD_DATE = '2026-11-17'   # update when the content changes: used for sitemap lastmod and dateModified
+BUILD_DATE = '2026-12-08'   # update when the content changes: used for sitemap lastmod and dateModified
 CLARITY_ID = 'yybv330g41'   # Microsoft Clarity project (visitor analytics). The official snippet is written to the top of site.js (self-hosted, no inline script, CSP stays strict); its queue stub is required, the tag alone does not start
 LOGO = 'lexonia-pro-clean-commercial-cleaning-logo.png'
 LOGO_DARK = 'lexonia-pro-clean-commercial-cleaning-logo-dark.png'
@@ -143,6 +143,11 @@ def cta_band(title='Ready for a cleaner space?', text='Tell us about your space 
             '<a href="%s" class="btn btn-ghost">%s</a></div>\n    </div>\n  </div>\n</section>\n' % (title, text, svg(I_ARROW, 18, 2.2), TEL, PHONE))
 
 # ---- reviews: ONLY reviews the owner has confirmed are real customers. Add here after he confirms.
+# Customer privacy rule: first name + last initial and the kind of cleaning only - never the customer's company, town or address.
+# Mitch V.: his Google review of Dec 7 2026, word for word (owner Dec 8 2026: 'Please, do!'). Why Us shows it from Dec 8;
+# the home page adds it on Tue Dec 15 2026, when the home page's 28-day change gate opens (last home change Nov 17, seo/changes.csv).
+REVIEW_MITCH = dict(name='Mitch V.', job='Office cleaning', src='Google review, Dec 2026',
+                    text='Oleg and his team do a great job with my office! We have a 1400 sqft office with plenty of foot traffic from customers and Oleg helps keep this place looking sharp.')
 REVIEWS = [
     dict(name='Jess E.', job='Commercial cleaning', src='Customer review, Sep 2026',
          text='Oleg responded very quickly to our request for a quote and we were able to schedule a walkthrough and work out an arranged cleaning schedule very easily. He is very easy to work with and professional.'),
@@ -152,15 +157,16 @@ REVIEWS = [
          text="LEXONIA crew cleans after we close. Everyone Lexonia sends is background-checked and follows the same procedures-lights, locks, alarm, every time. Months in, not a single access issue. We come in to a clean office and no evidence anyone was here:-)"),
 ]
 
-def reviews_section():
+def reviews_section(reviews=None):
+    reviews = REVIEWS if reviews is None else reviews
     cards = ''
-    for r in REVIEWS:
+    for r in reviews:
         stars = ''.join(svg(I_STAR, 18, 1.5).replace('fill="none"', 'fill="currentColor"') for _ in range(5))
         cards += ('      <figure class="review-card reveal">\n        <div class="stars" role="img" aria-label="5 out of 5 stars">%s</div>\n'
                   '        <blockquote><p>%s</p></blockquote>\n        <figcaption><strong>%s</strong> &middot; %s<br><span>%s</span></figcaption>\n      </figure>\n'
                   % (stars, r['text'], r['name'], r['job'], r['src']))
     return ('<section class="reviews">\n  <div class="container center">\n    <span class="kicker">Reviews</span>\n'
-            '    <h2 class="section-title">What Customers Say</h2>\n    <div class="review-list">\n' + cards + '    </div>\n'
+            '    <h2 class="section-title">What Customers Say</h2>\n    <div class="review-list%s">\n' % (' two-col' if len(reviews) == 4 else '') + cards + '    </div>\n'
             '  </div>\n</section>\n')
 
 def multi_story(heading_tag='h2', link=True):
@@ -390,7 +396,7 @@ WHY_FLOW = [('walk', 'Free walkthrough', 'About 45 to 60 minutes, so we can see 
             ('list', 'Maintenance visits', 'After that, each visit maintains it, on your schedule.')]
 why_page = ('<main id="top">\n' + page_hero('Why Us', 'How We Work', 'A written checklist for every visit, and an exact price in writing before we start.')
     + '<section>\n  <div class="container">\n    <h2 class="sr-only">Why choose Lexonia Pro Clean</h2>\n    <div class="why-grid">\n' + WHY_ITEMS + '    </div>\n' + AROUND + '  </div>\n</section>\n\n'
-    + reviews_section() + '\n' + cta_band() + '</main>\n')
+    + reviews_section([REVIEW_MITCH] + REVIEWS) + '\n' + cta_band() + '</main>\n')
 pages['why-us.html'] = dict(title='Why Us | Lexonia Pro Clean',
     desc='Written checklist every visit, free walkthrough, exact price in writing, evenings and nights, insured and background-checked.', active='why-us.html', body=why_page)
 
@@ -734,7 +740,8 @@ extra = '''
 .notbox p{margin-top:16px;color:var(--muted);font-size:.92rem}
 .reviews{background:var(--sky-2)}
 .review-list{display:grid;gap:24px;margin-top:40px;grid-template-columns:repeat(3,1fr);align-items:start}
-@media (max-width:960px){.review-list{grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto}}
+.review-list.two-col{grid-template-columns:repeat(2,1fr);max-width:960px;margin-left:auto;margin-right:auto}
+@media (max-width:960px){.review-list,.review-list.two-col{grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto}}
 .review-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;text-align:left;box-shadow:var(--shadow-sm)}
 .review-card .stars{color:#f6b93b;display:flex;gap:3px;margin-bottom:14px}
 .review-card blockquote p{font-size:1.05rem;color:var(--ink);margin-bottom:18px}
