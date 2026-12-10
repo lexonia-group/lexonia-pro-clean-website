@@ -27,6 +27,19 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-10 (weekly run)
+
+- Heartbeat: run 2026-12-10 06:22 CT, engine data 2026-12-07 (Monday run on the owner's computer).
+- Yardstick: 1 office cleaning Eden Prairie: not in top 10, not in map pack (town check Dec 7); Search Console "office cleaning services eden prairie" 2 impressions, position 39.5. 2 commercial cleaning Eden Prairie: not in top 10 (Dec 7); "commercial cleaning eden prairie" 3 impressions, 51.7. 3 janitorial services Eden Prairie: not in top 10 (Dec 7). 4 office cleaning Minnetonka: "office cleaning minnetonka" 1 impression, 1.0; not in top 10 in the town check (Dec 7). 5 office cleaning Edina: not in top 10 (Nov 2). 6 commercial cleaning Minneapolis: not in top 10 (Nov 30). 7 janitorial services Twin Cities, 8 retail store cleaning Minneapolis: not in results (approx., web search). 9 multi-story building cleaning: 22 impressions over 3 months, position 27.3 (unchanged; the Dec 17 article). 10 Lexonia Pro Clean: "lexonia" position 3.5; Bing #1 for the name.
+- Site, last 28 days: 2 clicks, 136 impressions (was 107), average position 29.8 (was 33.4); 3 months: 7 clicks, 241 impressions. 17 pages indexed (was 16). Pages (impressions / position): home 73 / 13.8 (2 clicks), why-us 29 / 7.0, contact 28 / 44.6, services 24 / 8.8, switching article 22 / 11.9, office-cleaning 19 / 24.8, how-often article 19 / 56.9, retail-cleaning 13 / 4.8, pricing article 7 / 30.3. New query: "switching from jan-pro what are my options" 4 impressions, position 4.2 (the Nov 26 switching article).
+- Google listing: 102 profile views (was 85), 0 interactions in November and December, 0 calls. Bing: 4 of our pages in the top 10 for the name (was 5); Bing Places listing live Dec 7. Copilot cited lexoniaproclean.com as a source for the Eden Prairie prompt (Dec 7) without naming us: the first assistant citation of the site.
+- Town checks Dec 7 (Eden Prairie, Minnetonka, Chanhassen): map pack 0 of 8, organic top 10 0 of 8, AI Overview shown 8, names us 0.
+- AI prompts naming us: 0 of 5 (Claude web search). Sources: BBB, BookCleanGo, Thumbtack, Anago, Executive Clean, EMD, Vanguard, Coverall, JAN-PRO, Stratus; cocllc.netlify.app for prompts D and E.
+- Leads (Dec 2 - Dec 10): website 0 (the quote form has had no runs since Nov 21); Thumbtack 6 house-cleaning requests (residential, not pursued); outreach 2 replies, both declined (Dec 8 "no", Dec 9 retiring), both on the do-not-contact list; 3 automatic replies.
+- Social: the daily publisher ran every day Dec 3 - Dec 9; posts went out Thu Dec 3 and Tue Dec 8.
+- Decision: no page change this week. No yardstick search with more than 1 impression sits in positions 4-10 (Close); "office cleaning minnetonka" (1.0) is Winning on 1 impression. The home page is locked until Dec 15 (owner-approved review card that day); the Nov 17 home change is judged at the Dec 17 run with the top-3 test and the dead-item check (items without impressions 8 weeks after Oct 19).
+- Changed: this week's article "Office Cleaning Rates: Per Hour or Per Visit?" goes live. Written ahead: "Janitorial, Commercial or Office Cleaning: What's the Difference?" for Thu Jan 7 2027 (buyer research Nov 2026, gap 2; owner rule: January topics come first from the buyer research gaps). Articles are now dated through Jan 7 2027.
+
 ## 2026-12-08 (owner change between weekly runs)
 
 - Changed (ledger type "owner request"): Why Us page - Mitch V.'s Google review of Dec 7 2026 added word for word as the first of 4 review cards (2 x 2 grid on wide screens, one column on phones). First name + last initial and "Office cleaning" only; no company or town. No title, description or price change.
