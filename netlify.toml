@@ -51,6 +51,11 @@
   [headers.values]
     X-Robots-Tag = "noindex, noimageindex"
 
+# Minnesota and Illinois only (owner request Dec 10 2026: "Limit site to the US, Minnesota"; Illinois added the same day for his VPN):
+# the edge function netlify/edge-functions/minnesota-only.js shows the same "not available in your region" page (status 403)
+# to people Netlify places outside Minnesota or Illinois. Search engines, AI search,
+# Google Business Profile link checks, Facebook/Meta link previews and Make pass by user agent; files (images, prices.json, sitemap) stay open.
+#
 # Visitors from these countries see a short "not available in your region" page at every address (local Twin Cities business):
 # IN = India (owner decision, Oct 19 2026), PK = Pakistan (owner request, Dec 4 2026).
 # Netlify matches the visitor's country at its edge. To block another country, add its two-letter code to the list.
