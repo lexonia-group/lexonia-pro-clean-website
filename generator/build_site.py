@@ -22,7 +22,7 @@ _sh.copytree(os.path.join(here, 'assets_src'), out, dirs_exist_ok=True)   # phot
 
 import json as _json
 SITE = 'https://lexoniaproclean.com/'
-BUILD_DATE = '2026-12-08'   # update when the content changes: used for sitemap lastmod and dateModified
+BUILD_DATE = '2026-12-15'   # update when the content changes: used for sitemap lastmod and dateModified
 CLARITY_ID = 'yybv330g41'   # Microsoft Clarity project (visitor analytics). The official snippet is written to the top of site.js (self-hosted, no inline script, CSP stays strict); its queue stub is required, the tag alone does not start
 LOGO = 'lexonia-pro-clean-commercial-cleaning-logo.png'
 LOGO_DARK = 'lexonia-pro-clean-commercial-cleaning-logo-dark.png'
@@ -145,7 +145,7 @@ def cta_band(title='Ready for a cleaner space?', text='Tell us about your space 
 # ---- reviews: ONLY reviews the owner has confirmed are real customers. Add here after he confirms.
 # Customer privacy rule: first name + last initial and the kind of cleaning only - never the customer's company, town or address.
 # Mitch V.: his Google review of Dec 7 2026, word for word (owner Dec 8 2026: 'Please, do!'). Why Us shows it from Dec 8;
-# the home page adds it on Tue Dec 15 2026, when the home page's 28-day change gate opens (last home change Nov 17, seo/changes.csv).
+# the home page shows it from Tue Dec 15 2026, when the home page's 28-day change gate opened (last home change Nov 17, seo/changes.csv).
 REVIEW_MITCH = dict(name='Mitch V.', job='Office cleaning', src='Google review, Dec 2026',
                     text='Oleg and his team do a great job with my office! We have a 1400 sqft office with plenty of foot traffic from customers and Oleg helps keep this place looking sharp.')
 REVIEWS = [
@@ -342,7 +342,7 @@ home = ('<main id="top">\n<section class="hero" style="padding-top:110px">\n  ' 
     + '    </div>\n    <p class="more"><a href="services.html#our-work" class="btn btn-ghost">More photos</a></p>\n  </div>\n</section>\n\n'
     '<section class="industries">\n  <div class="container center">\n    <span class="kicker">Who We Serve</span>\n    <h2 class="section-title">Built for Offices and Boutiques</h2>\n'
     '    <p class="section-lead" style="margin:0 auto">Every space has different standards. We tailor the checklist and the schedule to yours.</p>\n' + pills() + '    <p class="price-tease" style="margin-top:30px">Based in Eden Prairie, serving Minneapolis, St. Paul and the suburbs: ' + SUBURBS + '.</p>\n  </div>\n</section>\n\n'
-    + reviews_section() + '\n' + cta_band() + '</main>\n')
+    + reviews_section([REVIEW_MITCH] + REVIEWS) + '\n' + cta_band() + '</main>\n')
 pages['index.html'] = dict(title='Lexonia Pro Clean | Commercial Cleaning for Offices and Small Retail — Twin Cities, MN',
     desc='Commercial cleaning for offices and small retail stores across the Twin Cities metro. Insured, background-checked crews. Free walkthrough, then a written scope and exact price within 24 hours.',
     active='', body=home)

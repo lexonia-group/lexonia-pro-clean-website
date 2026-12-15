@@ -27,6 +27,11 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-15 (owner change between weekly runs)
+
+- Home page: Mitch V.'s Google review (Dec 7 2026, word for word) added as the first of 4 review cards, the same card Why Us shows since Dec 8 (owner Dec 8 2026: 'Please, do!'). Done on Dec 15, the day the home page's 28-day gate opened (last home change Nov 17). Ledger row 2026-12-15 index.html owner request. No title, description or price change.
+- Judging: the Nov 17 home title/description change is still judged at the Dec 17 run as planned; this card changes body text only, so the next home page change is possible from Jan 12 2027.
+
 ## 2026-12-10 (weekly run)
 
 - Heartbeat: run 2026-12-10 06:22 CT, engine data 2026-12-07 (Monday run on the owner's computer).
