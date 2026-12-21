@@ -10,12 +10,12 @@ Position source per item: Search Console average position when the query is visi
 
 1. office cleaning Eden Prairie MN
 2. commercial cleaning Eden Prairie MN
-3. janitorial services Eden Prairie MN
+3. cleaning services eden prairie (swapped in Dec 17 2026 for "janitorial services Eden Prairie MN": no impressions in 8 weeks)
 4. office cleaning Minnetonka MN
-5. office cleaning Edina MN
-6. commercial cleaning Minneapolis
-7. janitorial services Twin Cities
-8. retail store cleaning Minneapolis
+5. how often should an office be cleaned (swapped in Dec 17 2026 for "office cleaning Edina MN": no impressions)
+6. switching from jan-pro what are my options (swapped in Dec 17 2026 for "commercial cleaning Minneapolis": no impressions)
+7. janitorial services near me (swapped in Dec 17 2026 for "janitorial services Twin Cities": no impressions)
+8. retail store cleaning Minneapolis (no impressions; kept until a retail query shows impressions, as the only retail item)
 9. multi-story building cleaning (first Search Console query, Oct 2026)
 10. Lexonia Pro Clean
 
@@ -26,6 +26,21 @@ B. Recommend an office cleaning service in Edina MN that gives exact prices.
 C. Which janitorial companies clean small retail stores after hours in Minneapolis?
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
+
+## 2026-12-17 (weekly run, 8-week top-3 test)
+
+- Heartbeat: run 2026-12-17 06:22 CT, engine data 2026-12-14 (Monday run on the owner's computer). Cloud only: the owner's computer was not linked this morning.
+- Top-3 test (8 weeks after first impressions, data only): map pack 0 of 19 service-area cities; organic top 10 0 of 19 (latest town check per city, Nov 2 - Dec 14); Google AI Overview shown in every town check, names us in none. In the top 3 only for our name (Google #1 with 4 of our pages in the top 8; Bing #1 with 5 in the top 10) and, in Search Console, for 3 one-impression queries at 1.0 (commercial cleaning services in minnesota, office cleaning minnetonka, office cleaning services minnetonka); "switching from jan-pro what are my options" 4 impressions at 4.2 (the Nov 26 switching article).
+- Dead-item check (no impressions 8 weeks after Oct 19): items 3, 5, 6, 7 swapped for Search Console queries that do show impressions (see the yardstick); item 8 kept as the only retail item. Town checks keep measuring every city regardless.
+- Yardstick: 1 office cleaning Eden Prairie: not in top 10 (town check Dec 7); "office cleaning services eden prairie" 3 impressions, 46.7. 2 commercial cleaning Eden Prairie: not in top 10 (Dec 7); "commercial cleaning eden prairie" 3, 51.7. 3 cleaning services eden prairie: 9, 32.1. 4 office cleaning Minnetonka: 1, 1.0; not in top 10 in the town check (Dec 7). 5 how often should an office be cleaned: 12, 59.0. 6 switching from jan-pro: 4, 4.2. 7 janitorial services near me: 2, 10.0. 8 retail store cleaning Minneapolis: no impressions. 9 multi-story building cleaning: 22 impressions over 3 months; today's article. 10 Lexonia Pro Clean: #1 on Google and Bing.
+- Site, last 28 days: 2 clicks, 126 impressions (was 136), average position 31.6 (was 29.8); 3 months: 7 clicks, 265 impressions. 18 pages indexed (was 17). Pages (impressions / position): home 61 / 13.9 (2 clicks), contact 26 / 57.0, why-us 25 / 7.3, services 23 / 9.7, switching article 23 / 11.4, office-cleaning 20 / 30.1, how-often article 15 / 54.6, retail-cleaning 12 / 4.6.
+- Nov 17 home title change (owner request, judged after 4 weeks, data only): home impressions 74 / position 8.9 (Nov 23 read), 68 / 14.2, 73 / 13.8, 61 / 13.9 (Dec 14). No lift visible; not an engine change, so not reverted.
+- Town checks Dec 14 (Hopkins, Edina, Bloomington): map pack 0 of 8, organic top 10 0 of 8, AI Overview shown 8, names us 0.
+- AI prompts naming us: 0 of 5 (Claude web search). Sources: BBB, BookCleanGo, Thumbtack, Anago, Executive Clean, EMD, Vanguard, Coverall, JAN-PRO, Stratus, inven.ai; cocllc.netlify.app for prompts D and E.
+- Leads (Dec 10 - Dec 17): website 0 (no quote-form runs since Nov 21); Thumbtack 0; outreach: 1 reply declined (K2 Title, Dec 13, on the do-not-contact list), 1 address no longer valid (Dec 15, skip list), automatic replies only otherwise.
+- Social: the daily publisher ran every day Dec 10 - Dec 16; posts went out Thu Dec 10 and Tue Dec 15.
+- Decision: no page change this week. The only yardstick search in positions 4-10 (item 6, 4.2) is answered by a blog article, not a page; the home page is locked until Jan 12 2027 (Dec 15 review card).
+- Changed: this week's article "Floor-by-Floor Cleaning for Multi-Story Buildings" goes live (item 9). Written ahead: "First Cleaning Visit vs Regular Visits: What Changes" for Thu Jan 14 2027 (buyer research Nov 2026, gap 3: first visit vs regular visit). Articles are now dated through Jan 14 2027.
 
 ## 2026-12-15 (owner change between weekly runs)
 
