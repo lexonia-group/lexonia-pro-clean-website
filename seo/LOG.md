@@ -27,6 +27,19 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-24 (weekly run)
+
+- Heartbeat: run 2026-12-24 06:22 CT, engine data 2026-12-14 (stale: the Mon Dec 21 run found the owner's computer not linked, so no town checks or engine doc that day). Search Console read live in the owner's browser on Dec 21 instead. Cloud only this morning.
+- Site, last 28 days (Nov 23 - Dec 20): 2 clicks, 99 impressions (was 126), average position 30.1 (was 31.6). 18 pages indexed (unchanged; Google's last update Dec 17). Not indexed 13: 8 alternate pages with a canonical tag and 3 redirects (intended), the Dec 10 per-hour article "discovered, not crawled", 1 crawled and not indexed since Oct 19. Indexing requested Dec 21 for the Dec 10 and Dec 17 articles.
+- Google AI features (Search Console report, same 28 days): our pages shown 16 times as a source, 0 clicks (home 9, switching article 4, how-often article 1, contact 1, retail-cleaning 1, services 1); late October: 2.
+- Yardstick (Search Console, Dec 21 read): 3 cleaning services eden prairie: 1 impression, 21.0. 5 how often should an office be cleaned: 6, 52.7. 6 switching from jan-pro: 4, 4.2. 2 commercial cleaning eden prairie: 3, 51.7; "commercial cleaning services eden prairie mn" 4, 60.0. 1 office cleaning services eden prairie: 3, 46.7. 10 Lexonia Pro Clean: "lexonia" 2, 4.5. Items 4, 7, 8, 9: no impressions in these 28 days. Town checks: none since Dec 14.
+- AI prompts naming us: 0 of 5 (Claude web search). Sources: BBB, BookCleanGo, Thumbtack, Anago, Executive Clean, EMD, Vanguard, JAN-PRO, Coverall, Stratus, inven.ai, threebestrated; cocllc.netlify.app for prompts D and E.
+- Brave (the index behind Claude web search): home page submitted to Brave's re-fetch form Dec 21; Bravebot read robots.txt and the home page the same evening (200, let through by name); not yet in Brave results Dec 22.
+- Leads (Dec 16 - Dec 24): website 0 (no quote-form runs since Dec 10); Thumbtack 5 house-cleaning requests (residential, not pursued); outreach: no new replies (automatic replies only); holiday campaign finished Dec 21.
+- Social: the daily publisher ran every day Dec 16 - Dec 23; posts went out Thu Dec 17 and Tue Dec 22 (owner's boutique photo).
+- Decision: no page change this week. The only yardstick search in positions 4-10 (item 6, 4.2) is answered by a blog article, not a page.
+- Changed: this week's article "Scheduling Store Cleaning Around Retail Hours" goes live. Correction: the Dec 10 per-hour article quoted a buyer's "$50 an hour" question; dollar amounts on the site come only from the price table (README), so it now reads "Is this hourly rate too much?". Articles are dated through Jan 14 2027; the Jan 21 article waits for the buyer research file on the owner's computer (not reachable this morning) and is written at the next run that can read it.
+
 ## 2026-12-17 (weekly run, 8-week top-3 test)
 
 - Heartbeat: run 2026-12-17 06:22 CT, engine data 2026-12-14 (Monday run on the owner's computer). Cloud only: the owner's computer was not linked this morning.

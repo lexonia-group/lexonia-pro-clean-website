@@ -17,7 +17,7 @@ Office cleaning is quoted one of two ways: by the hour or per visit. An hourly r
 
 - **The rate is only part of the math.** The bill is the hourly rate times the number of cleaners times the hours. Two companies with the same hourly rate can send very different invoices.
 - **The hours come from the cleaning company.** How long your office takes is their estimate, and it can change once the work starts.
-- **"Is $50 an hour too much?" has no answer on its own.** It depends on how many hours your office takes, so compare the cost of a visit, not the cost of an hour.
+- **"Is this hourly rate too much?" has no answer on its own.** It depends on how many hours your office takes, so compare the cost of a visit, not the cost of an hour.
 
 ## How a per-visit price works
 
