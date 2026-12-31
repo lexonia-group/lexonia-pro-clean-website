@@ -1,5 +1,5 @@
 ---
-title: Janitorial, Commercial or Office Cleaning: What's the Difference?
+title: Janitorial, Commercial or Office Cleaning: The Difference
 slug: janitorial-vs-commercial-vs-office-cleaning
 date: 2027-01-07
 description: Janitorial services, commercial cleaning and office cleaning overlap. What each term usually means, and what to ask so a quote covers what you need.

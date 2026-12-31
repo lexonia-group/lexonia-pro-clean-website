@@ -27,6 +27,17 @@ C. Which janitorial companies clean small retail stores after hours in Minneapol
 D. How much does weekly office cleaning cost in Minnetonka MN for about 1,500 square feet?
 E. Commercial cleaning company for a multi-story office building in Bloomington MN?
 
+## 2026-12-31 (weekly run)
+
+- Heartbeat: run 2026-12-31 06:22 CT, engine data 2026-12-14 (stale: the Monday runs of Dec 21 and Dec 28 could not do the browser parts - no computer link on Dec 21, and on Dec 28 Chrome was connected only through two other profiles, not the Pro Clean one - so no town checks, Search Console read or engine doc since Dec 14). Cloud only this morning (computer not linked).
+- Site data: no new Search Console read since Dec 21 (2 clicks, 99 impressions, average position 30.1, 16 Google AI-feature showings; see Dec 24).
+- Yardstick: no new positions this week (no Search Console read, no town checks).
+- AI prompts naming us: 0 of 5 (Claude web search). Sources: BBB, BookCleanGo, Thumbtack, Anago, EMD, Executive Clean, JAN-PRO, Coverall, Stratus, Vanguard, inven.ai, threebestrated, Molly Maid; cocllc.netlify.app for prompts D and E.
+- Leads (Dec 24 - Dec 31): website 0 (no quote-form runs since Dec 10); Thumbtack 5 house-cleaning requests (residential, not pursued); outreach: no replies.
+- Social: the daily publisher ran every day Dec 23 - Dec 30; posts went out Thu Dec 24 and Tue Dec 29.
+- Decision: no page change this week (no new position data).
+- Changed: this week's article "What a Written Cleaning Checklist Should Cover" goes live. Two new articles keep the blog four weeks ahead: Jan 21 "What Does It Cost to Clean a 10,000 Sq Ft Office?" (Dec 2026 buyer research, unused buyer question) and Jan 28 "Do You Need a Deep Clean Before Regular Office Cleaning?" (buyer question; answered as the first reset clean of a recurring service). The Jan 7 article's title is shortened to "Janitorial, Commercial or Office Cleaning: The Difference": the old 65-character title would have failed the page-title length check on its publish day (found by a test build dated Jan 28). Articles are dated through Jan 28 2027.
+
 ## 2026-12-24 (weekly run)
 
 - Heartbeat: run 2026-12-24 06:22 CT, engine data 2026-12-14 (stale: the Mon Dec 21 run found the owner's computer not linked, so no town checks or engine doc that day). Search Console read live in the owner's browser on Dec 21 instead. Cloud only this morning.
